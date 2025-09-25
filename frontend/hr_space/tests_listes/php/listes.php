@@ -141,7 +141,7 @@
                         </h2>
 
                         <!-- boutons  -->
-                        <a href="">
+                        <a href="../../test/php/test.php">
                             <button class="text-sm text-gray-50 font-medium px-3 py-1.5 bg-orange-500 rounded-[5px] my-5 cursor-pointer">
                                + Créer un nouveau test
                             </button>
@@ -169,17 +169,6 @@
                             <p class="max-md:hidden text-[12px] text-center w-[15%] md:text-[15px]">15</p>
                             <p class="w-[18%]  text-[12px] text-center md:w-[15%] md:text-[15px]">actif</p>
                             <a href="../../resultats/php/resultat.php" class="w-[18%] text-center md:w-[15%]">
-                                <button class="w-[90%] mx-auto text-[12px] text-orange-500 cursor-pointer border-1 border-orange-500 rounded-[5px] md:text-[15px]">
-                                    Voir
-                                </button>
-                            </a>
-                        </div>
-                        <div class="w-full pb-1 mb-1 border-b-1 border-b-gray-200 flex items-center gap-1 md:p-1">
-                            <p class="w-[42%] text-[12px] md:w-[37%] md:text-[15px]">Développeur full-stack (Angular, Spring-boot)</p>
-                            <p class="w-[22%] text-[12px] text-center md:w-[18%] md:text-[15px]">25-10-2025</p>
-                            <p class="max-md:hidden text-[12px] text-center w-[15%] md:text-[15px]">15</p>
-                            <p class="w-[18%]  text-[12px] text-center md:w-[15%] md:text-[15px]">actif</p>
-                            <a href="" class="w-[18%] text-center md:w-[15%]">
                                 <button class="w-[90%] mx-auto text-[12px] text-orange-500 cursor-pointer border-1 border-orange-500 rounded-[5px] md:text-[15px]">
                                     Voir
                                 </button>
