@@ -196,9 +196,9 @@ require_once 'traitmt_test.php';
                         <?php foreach ($quizzes as $quiz): ?>
                             <div class="w-full pb-1 mb-1 border-b-1 border-b-gray-200 flex items-center gap-1 md:p-1">
                                 <p class="w-[42%] text-[12px] md:w-[37%] md:text-[15px]"><?= htmlspecialchars($quiz['quiz_name']) ?></p>
-                                <p id="deadline" class="w-[22%] text-[12px] text-center md:w-[18%] md:text-[15px]"><?= $quiz['quiz_deadline'] ?></p>
+                                <p id="" class="deadline w-[22%] text-[12px] text-center md:w-[18%] md:text-[15px]"><?= $quiz['quiz_deadline'] ?></p>
                                 <p class="max-md:hidden text-[12px] text-center w-[15%] md:text-[15px]"><?= $quiz['quiz_duration'] ?> min</p>
-                                <p id="statut" class="w-[18%]  text-[12px] text-center rounded md:w-[15%] md:text-[15px]"></p>
+                                <p id="" class="statut w-[18%] text-[12px] text-center rounded md:w-[15%] md:text-[15px]"></p>
                                 <div class="w-[18%] flex justify-between md:w-[15%] ">
                                     <a href="visualiser_test.php?id=<?= $quiz['quiz_id'] ?>" class="w-[48%] text-center">
                                         <button class="w-[90%] mx-auto text-[12px] p-0.5 bg-gray-600 text-white cursor-pointer rounded-[5px] md:text-[15px]">
